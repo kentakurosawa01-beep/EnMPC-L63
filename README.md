@@ -48,12 +48,6 @@ tracking modes may use different objective-error settings, as specified in
 variances explicitly. Success rates and RMSE are evaluated after the initial
 transient interval defined by `cfg.eval_start`.
 
-## Data
-
-The bundled reference trajectory and associated control are used only by tracking
-mode. Confirm that these data may be redistributed under the chosen repository
-license before public release.
-
 ## Files
 
 - `run_example.m`: configuration, execution, and plot

@@ -14,5 +14,3 @@
   `u_tru.mat` as associated reference data.
 - Pure MPC, L96, and particle methods are outside this minimal example.
 - Concrete experiment settings are kept in `run_example.m`, not duplicated here.
-- Redistribution permission for the bundled reference data must be confirmed.
-- A software license must be chosen before publication.
