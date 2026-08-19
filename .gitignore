@@ -1,0 +1,11 @@
+*.asv
+*.m~
+.DS_Store
+*.fig
+*.png
+*.jpg
+*.npy
+octave-workspace
+kawasaki_data/script.py
+*.mat
+!kawasaki_data/*.mat

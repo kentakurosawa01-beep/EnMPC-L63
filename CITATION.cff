@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the article below.
+title: EnMPC Lorenz-63 example
+authors:
+  - family-names: Kurosawa
+    given-names: Kenta
+  - family-names: Okazaki
+    given-names: Atsushi
+  - family-names: Kawasaki
+    given-names: Fumitoshi
+  - family-names: Kotsuki
+    given-names: Shunji
+preferred-citation:
+  type: article
+  title: Ensemble-based model predictive control using data assimilation techniques
+  authors:
+    - family-names: Kurosawa
+      given-names: Kenta
+    - family-names: Okazaki
+      given-names: Atsushi
+    - family-names: Kawasaki
+      given-names: Fumitoshi
+    - family-names: Kotsuki
+      given-names: Shunji
+  journal: Nonlinear Processes in Geophysics
+  year: 2025
+  volume: "32"
+  start: 293
+  end: 307
+  doi: 10.5194/npg-32-293-2025
+  url: https://doi.org/10.5194/npg-32-293-2025
