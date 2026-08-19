@@ -24,7 +24,9 @@ the bundled `kawasaki_data/x_tru.mat` trajectory. The corresponding
 The figure compares controlled and uncontrolled `x`, shows the three control
 components, and plots both Lorenz-63 trajectories in three dimensions. The returned structure also contains observations, forecast and
 analysis means, control-analysis means, control increments, RMSE, success rates,
-configuration, and model parameters.
+configuration, and model parameters. Tracking output additionally includes the
+reference state, its associated control, and controlled and uncontrolled tracking
+RMSE.
 
 ## Method
 
@@ -40,11 +42,17 @@ At every cycle:
 4. The controlled nature run and every control-analysis ensemble member advance
    one model step.
 
-Defaults follow `20241216_EnMPC_paper_v2`: 10 members, a 60-step prediction
-horizon, ETKF inflation 1.02, RTPP coefficient 0.1, penalty sharpness 0.3,
-observation variance 1, and objective-output variance 0.1. Tracking uses the
-effective objective variance `1.0` hard-coded in the December 2024 ETKF. The
-ETKF here uses the selected variances explicitly.
+Default settings follow the December 2024 research implementation. Penalty and
+tracking modes may use different objective-error settings, as specified in
+`run_example.m`. The ETKF uses the configured observation and objective-error
+variances explicitly. Success rates and RMSE are evaluated after the initial
+transient interval defined by `cfg.eval_start`.
+
+## Data
+
+The bundled reference trajectory and associated control are used only by tracking
+mode. Confirm that these data may be redistributed under the chosen repository
+license before public release.
 
 ## Files
 
